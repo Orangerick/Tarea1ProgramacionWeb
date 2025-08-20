@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.calculadoravectoresfx.HelloController">
+   <children>
+      <Canvas fx:id="CanvaVector" height="253.0" layoutX="381.0" layoutY="92.0" width="310.0" />
+      <Text layoutX="387.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Calculadora de Vectores">
+         <font>
+            <Font name="Avenir Medium Oblique" size="28.0" />
+         </font>
+      </Text>
+      <Text layoutX="82.0" layoutY="118.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vector A">
+         <font>
+            <Font name="System Bold Italic" size="22.0" />
+         </font>
+      </Text>
+      <Text layoutX="81.0" layoutY="299.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vector B">
+         <font>
+            <Font name="System Bold Italic" size="22.0" />
+         </font>
+      </Text>
+      <Text layoutX="82.0" layoutY="175.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Magnitud">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Text>
+      <Text layoutX="81.0" layoutY="234.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Angulo">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txfMagnitudUno" layoutX="177.0" layoutY="158.0" />
+      <TextField fx:id="txfAnguloUno" layoutX="177.0" layoutY="217.0" />
+      <Text layoutX="82.0" layoutY="352.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Magnitud">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Text>
+      <Text layoutX="81.0" layoutY="411.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Angulo">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txfMagnitudDos" layoutX="177.0" layoutY="335.0" />
+      <TextField fx:id="txfAnguloDos" layoutX="177.0" layoutY="394.0" />
+      <Button fx:id="btnRestar" layoutX="82.0" layoutY="468.0" mnemonicParsing="false" onAction="#btnRestarClicked" text="Restar Vectores" />
+      <Button fx:id="btnSumar" layoutX="231.0" layoutY="468.0" mnemonicParsing="false" onAction="#btnSumarClicked" text="Sumar Vectores" />
+
+      <Label layoutX="398.0" layoutY="377.0" text="Vector Resultante">
+         <font>
+            <Font name="System Bold Italic" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblCompX" layoutX="399.0" layoutY="405.0" text="Componente X:">
+         <font>
+            <Font name="Bangla MN" size="13.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblCompY" layoutX="573.0" layoutY="405.0" text="Componente Y:">
+         <font>
+            <Font name="Bangla MN" size="13.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblAngulo" layoutX="573.0" layoutY="466.0" text="Angulo:">
+         <font>
+            <Font name="Bangla MN" size="13.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblMagnitud" layoutX="399.0" layoutY="466.0" text="Magnitud:">
+         <font>
+            <Font name="Bangla MN" size="13.0" />
+         </font>
+      </Label>
+      <Text layoutX="1003.0" layoutY="517.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Version 3.4" />
+      <Text layoutX="753.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Introduccion de datos">
+         <font>
+            <Font name="System Bold Italic" size="13.0" />
+         </font>
+      </Text>
+      <Text layoutX="753.0" layoutY="66.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Ingresa los valores en los campos correspondientes para los dos vectores." wrappingWidth="332.90576171875" />
+      <Text layoutX="753.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cada vector tiene dos parámetros:" />
+      <Text layoutX="774.0" layoutY="136.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Magnitud: La longitud o tamaño del vector." wrappingWidth="310.0" />
+      <Text layoutX="774.0" layoutY="156.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Ángulo: La dirección del vector en grados, medido en sentido antihorario desde el eje X positivo." wrappingWidth="310.0" />
+      <Text layoutX="753.0" layoutY="203.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Resultados">
+         <font>
+            <Font name="System Bold Italic" size="13.0" />
+         </font>
+      </Text>
+      <Text fill="#ae0d0d" layoutX="753.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Rojo: Vector A" />
+      <Text fill="#070acd" layoutX="888.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Azul: Vector B" />
+      <Text fill="#25d00b" layoutX="753.0" layoutY="255.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Verde: Resultado de la suma (cuando se selecciona &quot;Sumar Vectores&quot;)" wrappingWidth="332.90576171875" />
+      <Text fill="#a10fc6" layoutX="753.0" layoutY="291.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Púrpura: Resultado de la resta (cuando se selecciona &quot;Restar Vectores&quot;)" wrappingWidth="332.90576171875" />
+      <Text layoutX="753.0" layoutY="368.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Asegúrate de ingresar solo valores numéricos en los campos de magnitud y ángulo." wrappingWidth="332.9057617187501">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Text>
+      <Text layoutX="753.0" layoutY="411.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Si los datos ingresados no son válidos, aparecerá un mensaje de error para corregir los valores." wrappingWidth="332.9057617187501">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Text>
+      <Text layoutX="478.0" layoutY="360.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cuadricula 155 x 130" />
+      <ImageView fx:id="imgLogo" fitHeight="88.0" fitWidth="74.0" layoutX="273.0" layoutY="19.0" opacity="0.57" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imag/logo.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnProcedimiento" layoutX="757.0" layoutY="491.0" mnemonicParsing="false" onAction="#btnMostrarProcedimiento" text="Mostrar procedimeinto" textAlignment="CENTER" />
+   </children>
+</Pane>

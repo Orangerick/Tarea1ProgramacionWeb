@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="542.0" prefWidth="638.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.calculadoravectoresfx.SecondWindowController">
+   <children>
+      <Text layoutX="39.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Procedimiento">
+         <font>
+            <Font name="Bodoni MT Bold Italic" size="24.0" />
+         </font>
+      </Text>
+      <Button fx:id="btnRegresar" layoutX="294.0" layoutY="473.0" mnemonicParsing="false" onAction="#btnRegresarClicked" text="Regresar" />
+      <Text layoutX="39.0" layoutY="87.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vector A:" />
+      <Label fx:id="lblValores1" layoutX="39.0" layoutY="100.0" text="Magnitud = *  Angulo= *" />
+      <Text layoutX="228.0" layoutY="87.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vector B:" />
+      <Label fx:id="lblValores2" layoutX="228.0" layoutY="100.0" text="Magnitud = *  Angulo= *" />
+      <Text layoutX="37.0" layoutY="155.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Descomposicion de Vectores en componentes">
+         <font>
+            <Font name="Arial Bold Italic" size="12.0" />
+         </font>
+      </Text>
+      <Label fx:id="lblAx" layoutX="39.0" layoutY="173.0" text="Ax = * Cos(*) = *" />
+      <Label fx:id="lblAy" layoutX="39.0" layoutY="198.0" text="Ay = * Sen(*) = *" />
+      <Label fx:id="lblBx" layoutX="281.0" layoutY="173.0" text="Bx = * Cos(*) = *" />
+      <Label fx:id="lblBy" layoutX="282.0" layoutY="198.0" text="Bx = * Sen(*) = *" />
+      <Text layoutX="37.0" layoutY="245.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Suma de componentes">
+         <font>
+            <Font name="Arial Bold Italic" size="12.0" />
+         </font>
+      </Text>
+      <Label fx:id="lblRx" layoutX="39.0" layoutY="263.0" text="Rx = (*) + (*) = *" />
+      <Label fx:id="lblRy" layoutX="282.0" layoutY="263.0" text="Ry = (*) + (*) = *" />
+      <Text layoutX="37.0" layoutY="305.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Calcular la magnitud del vector resultante:">
+         <font>
+            <Font name="Arial Bold Italic" size="12.0" />
+         </font>
+      </Text>
+      <Label fx:id="lblR" layoutX="39.0" layoutY="320.0" text="R = Rx + Ry" />
+      <Text layoutX="37.0" layoutY="361.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Calcular el ángulo del vector resultante:">
+         <font>
+            <Font name="Arial Bold Italic" size="12.0" />
+         </font>
+      </Text>
+      <Label fx:id="lblAnguloR" layoutX="39.0" layoutY="378.0" text="θR = tan ^-1(*)  = *" />
+   </children>
+</Pane>
